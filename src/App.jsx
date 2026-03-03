@@ -1,7 +1,7 @@
 import { useState } from 'react'
 import './App.css'
 import { BrowserRouter, Routes, Route } from 'react-router-dom'
-import P3 from './Components/P3'   // make sure you import it
+import P3 from './Components/P3'
 
 function App() {
   const [count, setCount] = useState(0)
